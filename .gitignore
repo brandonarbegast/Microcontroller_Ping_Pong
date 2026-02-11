@@ -1,0 +1,28 @@
+# ===== Build outputs =====
+*.obj
+*.OBJ
+*.lst
+*.LST
+*.m51
+*.M51
+*.map
+*.out
+*.hex
+*.bin
+
+# ===== Temporary/backups =====
+*.#*
+tmp.*
+*.bak
+
+# ===== Logs =====
+*.log
+
+# ===== OS junk =====
+Thumbs.db
+.DS_Store
+
+# ===== Keil autos =====
+*.dep
+*.crf
+*.d
